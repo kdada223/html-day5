@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5일차</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="open-btn" onclick="boxCon('.container1', 'flex')">1번과제</button>
+    <button class="open-btn" onclick="boxCon('.container2', 'flex')">2번과제</button>
+    <button class="open-btn" onclick="boxCon('.container3', 'flex')">3번과제</button>
+    <button class="open-btn" onclick="boxCon('.container4', 'flex')">4번과제</button>
+    <button class="open-btn" onclick="boxCon('.big-box', 'block')">5번과제</button>
+   
+    <div class="container1">
+      <div class="box1 box1-1">div1</div>
+      <div class="box1 box1-2">div2</div>
+      <div class="box1 box1-3">div3</div>
+    <button class="button1 button-close" onclick="boxCon('.container1', 'none'); useOpenButton();" >1번과제닫기</button>
+    </div>
+  
+    <div class="container2">
+      <div class="box2 box2-1">div1</div>
+      <div class="box2 box2-2">div2</div>
+      <div class="box2 box2-3">div3</div>
+      <button class="button2 button-close" onclick="boxCon('.container2', 'none'); useOpenButton();">2번과제닫기</button>
+    </div>
+
+    <div class="container3">
+      <div class="box3-1">
+        div1
+        <div class="box3-2">div2</div>
+      </div>
+      <button class="button3 button-close" onclick="boxCon('.container3', 'none'); useOpenButton();">3번과제닫기</button>
+    </div>
+
+    <div class="container4">
+      <div class="box4-1">div1</div>
+      <div class="box4-2">div2</div>
+      <button class="button4 button-close" onclick="boxCon('.container4', 'none'); useOpenButton();">4번과제닫기</button>
+    </div>
+
+    <div class="big-box">
+      div1
+      <div class="box5-1">div2</div>
+      <div class="box5-2">div3</div>
+      <button class="button5 button-close" onclick="boxCon('.big-box', 'none'); useOpenButton();">5번과제닫기</button>
+    </div>
+
+    <script>
+      function boxCon(classname, dispalyvalue) {
+        // open버튼에 하나씩 반복해서 실행해라 어떤걸? 배열로 묶인 open 버튼 클래스를 가진 요소들을 무엇을? 버튼을 비활성화 하는걸 트루로
+        // 오픈온클릭 이벤트가 생겼을 때
+        document.querySelectorAll('.open-btn').forEach(btn => btn.disabled = true);
+        document.querySelector(classname).style.display = dispalyvalue;
+      }
+      // 닫기온클릭 이벤트가 생겼을 때
+      function useOpenButton() {
+          document.querySelectorAll('.open-btn').forEach(btn => btn.disabled = false);
+        }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+.container1 {
+  /* display: flex; */
+  display: none;
+  flex-direction: row;
+  justify-content: space-between;
+  
+}
+.box1 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  color: white;
+}
+.box1-2 {
+  position: relative;
+  left: 450px;
+}
+
+.container2 {
+  /* display: flex; */
+  display: none;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+}
+.box2 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  color: white;
+}
+.box2-2 {
+  align-self: center;
+}
+.box2-3 {
+  align-self: flex-end;
+}
+.container3 {
+  height: 100vh;
+  /* display: flex;*/
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.box3-1 {
+  width: 200px;
+  height: 200px;
+  background-color: black;
+  color: white;
+  position: relative;
+}
+.box3-2 {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  position: absolute;
+  top: 50px;
+  left: 50px;
+}
+.container4 {
+  height: 100vh;
+  /* display: flex; */
+  display: none;
+  color: white;
+}
+.box4-1 {
+  width: 200px;
+  height: 200px;
+  background-color: black;
+  z-index: 1;
+}
+.box4-2 {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  position: relative;
+  top: 100px;
+  right: 100px;
+  z-index: 2;
+}
+
+.big-box {
+  display: none;
+  width: 60vw;
+  height: 300px;
+  background-color: gray;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  color: white;
+}
+
+.box5-1 {
+  width: 200px;
+  height: 200px;
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+}
+.box5-2 {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+button {
+  width: 200px;
+  height: 50px;
+  margin-right: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 30px;
+  position: relative;
+  
+
+}
+button:hover{
+  cursor: pointer;
+  background-color: black;
+  color: white;
+}
+.button1{
+  
+  top: 200px;
+  right: 1695px;
+}
+.button2{
+  
+  left: 225px;
+}
+.button-close{
+  background-color: aquamarine;
+}
+.button3{
+  
+  top: 150px;
+  left: -200px;
+}
+.button4{
+  top: 310px;
+  left: -350px;
+}
+.button5{
+  bottom: 60px;
+  right: 35px;
+}
